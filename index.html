@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>NEXUS AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">✦</div>
+        <span>NEXUS AI</span>
+      </div>
+
+      <button class="new-chat" id="newChat">
+        + Новый диалог
+      </button>
+
+      <div class="history-title">ИСТОРИЯ</div>
+      <div id="history" class="history"></div>
+
+      <div class="sidebar-bottom">
+        <span> NEXUS AI</span>
+        <small>Personal AI Assistant</small>
+      </div>
+    </aside>
+
+    <main class="main">
+
+      <header class="topbar">
+        <button id="menuButton" class="menu-button">☰</button>
+        <div class="top-title">NEXUS AI <span>Assistant</span></div>
+        <div class="status">
+          <span class="status-dot"></span>
+          Online
+        </div>
+      </header>
+
+      <section class="chat" id="chat">
+
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div>
+          <h1>Чем могу помочь?</h1>
+          <p>Я NEXUS — твой интеллектуальный помощник.</p>
+
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Расскажи о себе">
+              ✦ Расскажи о себе
+            </button>
+            <button class="suggestion" data-prompt="Помоги написать код">
+              &lt;/&gt; Помоги написать код
+            </button>
+            <button class="suggestion" data-prompt="Объясни сложную тему простыми словами">
+              ◈ Объясни сложную тему
+            </button>
+            <button class="suggestion" data-prompt="Предложи интересную идею для проекта">
+              ✧ Идея для проекта
+            </button>
+          </div>
+        </div>
+
+        <div id="messages" class="messages"></div>
+
+      </section>
+
+      <footer class="composer-area">
+        <form id="chatForm" class="composer">
+          <textarea
+            id="messageInput"
+            placeholder="Напиши сообщение NEXUS..."
+            rows="1"
+            maxlength="10000"
+          ></textarea>
+
+          <button type="submit" id="sendButton">
+            ↑
+          </button>
+        </form>
+
+        <p class="disclaimer">
+          NEXUS AI может допускать ошибки. Проверяй важную информацию.
+        </p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
